@@ -1,0 +1,40 @@
+name: 申请试用 / Request a trial
+description: 申请试用激活码、AAR 和 Demo APK。请不要在这里留手机号，我们会通过 GitHub 回复联系方式。
+title: "[试用申请] 公司名 - 设备类型"
+labels: ["trial"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: 公司 / 团队
+    validations:
+      required: true
+  - type: dropdown
+    id: chip
+    attributes:
+      label: 芯片型号
+      options: [RK3566, RK3568, 其他（请在下方说明）]
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: 安卓版本
+  - type: input
+    id: scene
+    attributes:
+      label: 设备类型
+      placeholder: 商品秤 / 分拣秤 / 留样秤 / 收银 / 其他
+  - type: input
+    id: goods
+    attributes:
+      label: 要识别的商品类型
+      placeholder: 散装果蔬 / 烘焙 / 熟食 ...
+  - type: input
+    id: volume
+    attributes:
+      label: 预计数量（台）
+  - type: textarea
+    id: note
+    attributes:
+      label: 其他需求
